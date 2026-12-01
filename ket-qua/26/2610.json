@@ -1,0 +1,195 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2610",
+    "nut": "bieu:2610",
+    "chuong": "26",
+    "ten": "Quặng crôm và tinh quặng crôm",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "a23261ab8d2434fea31e6ba940a99449865f324638ea7c761713e0eec1961909",
+    "canCu": [
+      {
+        "idCau": "bieu:2610#1",
+        "trich": "Quặng crôm và tinh quặng crôm",
+        "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+      },
+      {
+        "idCau": "nhom:2610:ct:1#1",
+        "trich": "Nhóm này bao gồm chromite (hoặc quặng sắt crom) có nghĩa là dạng oxit của crom và sắt.",
+        "vanTay": "465b96609c6e96efd56cf73237e0f3f1763e89bc87eda263d2728f2f3111ed2f"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Quặng crôm và tinh quặng crôm dùng trong công nghiệp luyện kim, chủ yếu là chromite (quặng sắt crôm - oxit của crôm và sắt), chưa qua quy trình không thông thường đối với luyện kim.",
+        "canCu": [
+          {
+            "idCau": "bieu:2610#1",
+            "trich": "Quặng crôm và tinh quặng crôm",
+            "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+          },
+          {
+            "idCau": "chuong:26:cg:2#1",
+            "trich": "2. Theo mục đích của các nhóm từ 26.01 đến 26.17, thuật ngữ \"quặng\" là khoáng sản của nhiều thực thể khoáng chất thường được dùng trong công nghiệp luyện kim để tách thuỷ ngân, kim loại thuộc nhóm 28.44 hoặc các kim loại thuộc Phần XIV hoặc XV, ngay cả khi các quặng này không dùng để luyện kim. ",
+            "vanTay": "997659e75471272f5f06459e4530028fb61aa243652938b74b1552805d1bc100"
+          },
+          {
+            "idCau": "chuong:26:cg:2#2",
+            "trich": "Tuy nhiên, các nhóm từ 26.01 đến 26.17 không bao gồm các loại khoáng đã qua các quy trình không thông thường đối với ngành công nghiệp luyện kim.",
+            "vanTay": "24b7040696daf8165f9591cc1da5999ca8d916f1e3228d22d5352c06977b8bdb"
+          },
+          {
+            "idCau": "nhom:2610:ct:1#1",
+            "trich": "Nhóm này bao gồm chromite (hoặc quặng sắt crom) có nghĩa là dạng oxit của crom và sắt.",
+            "vanTay": "465b96609c6e96efd56cf73237e0f3f1763e89bc87eda263d2728f2f3111ed2f"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Crôm oxit và hydroxit sản xuất nhân tạo",
+        "dich": "chuong:28",
+        "canCu": [
+          {
+            "idCau": "chuong:26:kq:11#1",
+            "trich": "Các tinh quặng thu được bằng quy trình xử lý, trừ các biện pháp nung hoặc thiêu, mà các biện pháp này làm thay đổi thành phần hoá học hoặc cấu trúc tinh thể của quặng cơ bản thì sẽ bị loại trừ (phần chung chương 28). ",
+            "vanTay": "bdbddbc00e00ac67051ae89a968f8c1b9b8afe99ee9d4d92d2f9d3027a36232f"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": []
+  },
+  "dieuKien": [
+    {
+      "nut": "bieu:2610",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng crôm và tinh quặng crôm"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2610:ct:1#1",
+      "cauHoi": "Hàng hóa có phải là quặng crôm hoặc tinh quặng crôm chưa qua xử lý ngoài luyện kim không?",
+      "nguon": "bieu:2610#1",
+      "id": "hs:bieu:2610:8201",
+      "trich": "Quặng crôm và tinh quặng crôm",
+      "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac",
+      "moNguonVanTay": "465b96609c6e96efd56cf73237e0f3f1763e89bc87eda263d2728f2f3111ed2f"
+    },
+    {
+      "nut": "bieu:261000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng crôm và tinh quặng crôm"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2610:ct:1#1",
+      "cauHoi": "Hàng hóa có phải là quặng crôm hoặc tinh quặng crôm (chromite - quặng sắt crôm) chưa qua xử lý ngoài luyện kim không?",
+      "nguon": "bieu:261000#1",
+      "id": "hs:bieu:261000:8201",
+      "trich": "Quặng crôm và tinh quặng crôm",
+      "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac",
+      "moNguonVanTay": "465b96609c6e96efd56cf73237e0f3f1763e89bc87eda263d2728f2f3111ed2f"
+    },
+    {
+      "nut": "bieu:26100000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng crôm và tinh quặng crôm"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2610:ct:1#1",
+      "cauHoi": "Hàng hóa có phải là quặng crôm hoặc tinh quặng crôm (chromite - quặng sắt crôm) chưa qua xử lý ngoài luyện kim không?",
+      "nguon": "bieu:26100000#1",
+      "id": "hs:bieu:26100000:8201",
+      "trich": "Quặng crôm và tinh quặng crôm",
+      "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac",
+      "moNguonVanTay": "465b96609c6e96efd56cf73237e0f3f1763e89bc87eda263d2728f2f3111ed2f"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:261000",
+      "maSo": "261000",
+      "cap": 6,
+      "ten": "Quặng crôm và tinh quặng crôm",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2610:8201",
+        "hs:bieu:261000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:261000#1",
+          "trich": "Quặng crôm và tinh quặng crôm",
+          "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+        },
+        {
+          "idCau": "bieu:2610#1",
+          "trich": "Quặng crôm và tinh quặng crôm",
+          "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:26100000",
+      "maSo": "26100000",
+      "cap": 8,
+      "ten": "Quặng crôm và tinh quặng crôm",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2610:8201",
+        "hs:bieu:261000:8201",
+        "hs:bieu:26100000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:26100000#1",
+          "trich": "Quặng crôm và tinh quặng crôm",
+          "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+        },
+        {
+          "idCau": "bieu:2610#1",
+          "trich": "Quặng crôm và tinh quặng crôm",
+          "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+        },
+        {
+          "idCau": "bieu:261000#1",
+          "trich": "Quặng crôm và tinh quặng crôm",
+          "vanTay": "54fa06404de6659add1776119e8d91f8e7d692547454a6637da04531600897ac"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

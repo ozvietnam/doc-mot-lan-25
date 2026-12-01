@@ -1,0 +1,205 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2605",
+    "nut": "bieu:2605",
+    "chuong": "26",
+    "ten": "Quặng coban và tinh quặng coban",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "7963da5a5b7605dd6ddcee84e13d4dafd2ec9c1921f5358c27e7f623d4b10228",
+    "canCu": [
+      {
+        "idCau": "bieu:2605#1",
+        "trich": "Quặng coban và tinh quặng coban",
+        "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+      },
+      {
+        "idCau": "nhom:2605:ct:1#1",
+        "trich": "Các quặng chính thường được phân loại trong nhóm này là:",
+        "vanTay": "49cbd4c54b668fe79cb77260c44473ccf5b9d46dfea9659e7a917ba00e03dc91"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Quặng coban và tinh quặng coban dùng trong công nghiệp luyện kim (cobaltite, heterogenite, linnaeite, smaltite).",
+        "canCu": [
+          {
+            "idCau": "bieu:2605#1",
+            "trich": "Quặng coban và tinh quặng coban",
+            "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+          },
+          {
+            "idCau": "chuong:26:cg:2#1",
+            "trich": "2. Theo mục đích của các nhóm từ 26.01 đến 26.17, thuật ngữ \"quặng\" là khoáng sản của nhiều thực thể khoáng chất thường được dùng trong công nghiệp luyện kim để tách thuỷ ngân, kim loại thuộc nhóm 28.44 hoặc các kim loại thuộc Phần XIV hoặc XV, ngay cả khi các quặng này không dùng để luyện kim. ",
+            "vanTay": "997659e75471272f5f06459e4530028fb61aa243652938b74b1552805d1bc100"
+          },
+          {
+            "idCau": "nhom:2605:ct:1#1",
+            "trich": "Các quặng chính thường được phân loại trong nhóm này là:",
+            "vanTay": "49cbd4c54b668fe79cb77260c44473ccf5b9d46dfea9659e7a917ba00e03dc91"
+          }
+        ]
+      },
+      {
+        "moTa": "Chưa qua quy trình không thông thường đối với luyện kim và không phải coban sten nấu chảy.",
+        "canCu": [
+          {
+            "idCau": "chuong:26:cg:2#2",
+            "trich": "Tuy nhiên, các nhóm từ 26.01 đến 26.17 không bao gồm các loại khoáng đã qua các quy trình không thông thường đối với ngành công nghiệp luyện kim.",
+            "vanTay": "24b7040696daf8165f9591cc1da5999ca8d916f1e3228d22d5352c06977b8bdb"
+          },
+          {
+            "idCau": "chuong:26:cg:1:g#1",
+            "trich": "(g) Đồng, niken hoặc coban sten sản xuất bằng quy trình nấu chảy (Phần XV).",
+            "vanTay": "58531750db97d26e48ddf67e75931625558ecc41e71803dd9668bebde468e580"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Coban sten sản xuất bằng quy trình nấu chảy",
+        "dich": "phan:XV",
+        "canCu": [
+          {
+            "idCau": "chuong:26:cg:1:g#1",
+            "trich": "(g) Đồng, niken hoặc coban sten sản xuất bằng quy trình nấu chảy (Phần XV).",
+            "vanTay": "58531750db97d26e48ddf67e75931625558ecc41e71803dd9668bebde468e580"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": []
+  },
+  "dieuKien": [
+    {
+      "nut": "bieu:2605",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng coban và tinh quặng coban"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2605:ct:1#1",
+      "cauHoi": "Hàng hóa có phải là quặng coban hoặc tinh quặng coban chưa qua xử lý ngoài luyện kim không?",
+      "nguon": "bieu:2605#1",
+      "id": "hs:bieu:2605:8201",
+      "trich": "Quặng coban và tinh quặng coban",
+      "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83",
+      "moNguonVanTay": "49cbd4c54b668fe79cb77260c44473ccf5b9d46dfea9659e7a917ba00e03dc91"
+    },
+    {
+      "nut": "bieu:260500",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng coban và tinh quặng coban"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2605:ct:1#1",
+      "cauHoi": "Hàng hóa có phải là quặng coban hoặc tinh quặng coban (cobaltite, heterogenite, linnaeite, smaltite) chưa qua xử lý ngoài luyện kim không?",
+      "nguon": "bieu:260500#1",
+      "id": "hs:bieu:260500:8201",
+      "trich": "Quặng coban và tinh quặng coban",
+      "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83",
+      "moNguonVanTay": "49cbd4c54b668fe79cb77260c44473ccf5b9d46dfea9659e7a917ba00e03dc91"
+    },
+    {
+      "nut": "bieu:26050000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng coban và tinh quặng coban"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2605:ct:1#1",
+      "cauHoi": "Hàng hóa có phải là quặng coban hoặc tinh quặng coban (cobaltite, heterogenite, linnaeite, smaltite) chưa qua xử lý ngoài luyện kim không?",
+      "nguon": "bieu:26050000#1",
+      "id": "hs:bieu:26050000:8201",
+      "trich": "Quặng coban và tinh quặng coban",
+      "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83",
+      "moNguonVanTay": "49cbd4c54b668fe79cb77260c44473ccf5b9d46dfea9659e7a917ba00e03dc91"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:260500",
+      "maSo": "260500",
+      "cap": 6,
+      "ten": "Quặng coban và tinh quặng coban",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2605:8201",
+        "hs:bieu:260500:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:260500#1",
+          "trich": "Quặng coban và tinh quặng coban",
+          "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+        },
+        {
+          "idCau": "bieu:2605#1",
+          "trich": "Quặng coban và tinh quặng coban",
+          "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:26050000",
+      "maSo": "26050000",
+      "cap": 8,
+      "ten": "Quặng coban và tinh quặng coban",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2605:8201",
+        "hs:bieu:260500:8201",
+        "hs:bieu:26050000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:26050000#1",
+          "trich": "Quặng coban và tinh quặng coban",
+          "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+        },
+        {
+          "idCau": "bieu:2605#1",
+          "trich": "Quặng coban và tinh quặng coban",
+          "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+        },
+        {
+          "idCau": "bieu:260500#1",
+          "trich": "Quặng coban và tinh quặng coban",
+          "vanTay": "da0af03b67b371addc870f7335a721327ed3af863a2e18e83a3651e162eb4c83"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
