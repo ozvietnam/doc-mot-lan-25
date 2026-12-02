@@ -1,0 +1,378 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2613",
+    "nut": "bieu:2613",
+    "chuong": "26",
+    "ten": "Quặng molipden và tinh quặng molipden",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "69e2b3fd6e132e231e2f53bab3dc0e4e68d7ee00fd12db07054c0f2679463fe4",
+    "canCu": [
+      {
+        "idCau": "bieu:2613#1",
+        "trich": "Quặng molipden và tinh quặng molipden",
+        "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+      },
+      {
+        "idCau": "nhom:2613:ct:1#1",
+        "trich": "Các loại quặng molipden chính thường được phân loại trong nhóm này là:",
+        "vanTay": "a3a76b7b1e441d30f917c92a7328a1ff764479cfc54b975ddd876b0f029e88a5"
+      },
+      {
+        "idCau": "nhom:2613:ct:4#1",
+        "trich": "Nhóm này cũng bao gồm tinh quặng molybdenite đã nung (“molybdic oxit kỹ thuật”) thu được bằng cách chỉ nung các tinh quặng molybdenite.",
+        "vanTay": "4904b167d47f3875117704e83c129a341410251e4eaced2b554523151b12dfd9"
+      },
+      {
+        "idCau": "nhom:2613:ct:5#1",
+        "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+        "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Quặng molipden và tinh quặng molipden (molybdenite, wulfenite), kể cả tinh quặng molybdenite đã nung (\"molybdic oxit kỹ thuật\") thu được bằng cách chỉ nung tinh quặng molybdenite.",
+        "canCu": [
+          {
+            "idCau": "bieu:2613#1",
+            "trich": "Quặng molipden và tinh quặng molipden",
+            "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+          },
+          {
+            "idCau": "nhom:2613:ct:1#1",
+            "trich": "Các loại quặng molipden chính thường được phân loại trong nhóm này là:",
+            "vanTay": "a3a76b7b1e441d30f917c92a7328a1ff764479cfc54b975ddd876b0f029e88a5"
+          },
+          {
+            "idCau": "nhom:2613:ct:4#1",
+            "trich": "Nhóm này cũng bao gồm tinh quặng molybdenite đã nung (“molybdic oxit kỹ thuật”) thu được bằng cách chỉ nung các tinh quặng molybdenite.",
+            "vanTay": "4904b167d47f3875117704e83c129a341410251e4eaced2b554523151b12dfd9"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Molybdenite được chế biến làm chất bôi trơn",
+        "dich": "bieu:2530",
+        "canCu": [
+          {
+            "idCau": "nhom:2613:ct:5#1",
+            "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+            "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "2520",
+        "tenNhom": "Thạch cao; thạch cao khan; thạch cao plaster (bao gồm thạch cao nung hoặc canxi sulphat đã nung), đã hoặc chưa nhuộm màu, có hoặc không thêm một lượng nhỏ chất xúc tác hoặc chất ức chế",
+        "lyDo": "Thạch cao (canxi sulphat) thuộc nhóm 25.20 không liên quan đến quặng và tinh quặng molipden thuộc nhóm 26.13.",
+        "canCu": [
+          {
+            "idCau": "bieu:2520#1",
+            "trich": "Thạch cao; thạch cao khan; thạch cao plaster (bao gồm thạch cao nung hoặc canxi sulphat đã nung), đã hoặc chưa nhuộm màu, có hoặc không thêm một lượng nhỏ chất xúc tác hoặc chất ức chế",
+            "vanTay": "8379e49e61d41e269957998c69e9eb91fd07ef8e37aafe8e47b5950467c05543"
+          },
+          {
+            "idCau": "bieu:2613#1",
+            "trich": "Quặng molipden và tinh quặng molipden",
+            "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "trangThaiNung",
+        "moTa": "Phân tách quặng/tinh quặng molipden đã nung (2613.10) với chưa nung/loại khác (2613.90)",
+        "canCu": [
+          {
+            "idCau": "bieu:261310#1",
+            "trich": "- Đã nung",
+            "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715"
+          },
+          {
+            "idCau": "bieu:261390#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "nut": "bieu:2613",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiQuangKimLoai",
+      "tap": [
+        "quặng molipden và tinh quặng molipden"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": [
+        "nhom:2613:ct:1#1",
+        "nhom:2613:ct:4#1"
+      ],
+      "cauHoi": "Hàng hóa có phải là quặng molipden hoặc tinh quặng molipden (kể cả tinh quặng molybdenite đã nung thành molybdic oxit kỹ thuật) không?",
+      "nguon": "bieu:2613#1",
+      "id": "hs:bieu:2613:8201",
+      "trich": "Quặng molipden và tinh quặng molipden",
+      "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725",
+      "moNguonVanTay": {
+        "nhom:2613:ct:1#1": "a3a76b7b1e441d30f917c92a7328a1ff764479cfc54b975ddd876b0f029e88a5",
+        "nhom:2613:ct:4#1": "4904b167d47f3875117704e83c129a341410251e4eaced2b554523151b12dfd9"
+      }
+    },
+    {
+      "nut": "bieu:2613",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2613:ct:5#1",
+      "cauHoi": "Hàng hóa có phải là molybdenite đã chế biến làm chất bôi trơn (thuộc nhóm 25.30) không?",
+      "nguon": "nhom:2613:ct:5#1",
+      "id": "hs:bieu:2613:8202",
+      "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+      "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241",
+      "moNguonVanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+    },
+    {
+      "nut": "bieu:261310",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trangThaiNung",
+      "tap": [
+        "đã nung"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2613:ct:4#1",
+      "cauHoi": "Quặng hoặc tinh quặng molipden có đã qua nung (như molybdic oxit kỹ thuật chỉ thu bằng nung tinh quặng molybdenite) không?",
+      "nguon": "bieu:261310#1",
+      "id": "hs:bieu:261310:8201",
+      "trich": "- Đã nung",
+      "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715",
+      "moNguonVanTay": "4904b167d47f3875117704e83c129a341410251e4eaced2b554523151b12dfd9"
+    },
+    {
+      "nut": "bieu:26131000",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trangThaiNung",
+      "tap": [
+        "đã nung"
+      ],
+      "daTri": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2613:ct:4#1",
+      "cauHoi": "Quặng hoặc tinh quặng molipden có đã qua nung (như molybdic oxit kỹ thuật chỉ thu bằng nung tinh quặng molybdenite) không?",
+      "nguon": "bieu:26131000#1",
+      "id": "hs:bieu:26131000:8201",
+      "trich": "- Đã nung",
+      "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715",
+      "moNguonVanTay": "4904b167d47f3875117704e83c129a341410251e4eaced2b554523151b12dfd9"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:261310",
+      "maSo": "261310",
+      "cap": 6,
+      "ten": "- Đã nung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2613:8201",
+        "hs:bieu:2613:8202",
+        "hs:bieu:261310:8201"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:261390",
+          "idCau": "bieu:261390#1",
+          "trich": "- Loại khác"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:261310#1",
+          "trich": "- Đã nung",
+          "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715"
+        },
+        {
+          "idCau": "bieu:2613#1",
+          "trich": "Quặng molipden và tinh quặng molipden",
+          "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+        },
+        {
+          "idCau": "nhom:2613:ct:5#1",
+          "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+          "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+        },
+        {
+          "idCau": "bieu:261390#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:261390",
+      "maSo": "261390",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2613:8201",
+        "hs:bieu:2613:8202"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:261310",
+          "idCau": "bieu:261310#1",
+          "trich": "- Đã nung"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:261390#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "bieu:2613#1",
+          "trich": "Quặng molipden và tinh quặng molipden",
+          "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+        },
+        {
+          "idCau": "nhom:2613:ct:5#1",
+          "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+          "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+        },
+        {
+          "idCau": "bieu:261310#1",
+          "trich": "- Đã nung",
+          "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:26131000",
+      "maSo": "26131000",
+      "cap": 8,
+      "ten": "- Đã nung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2613:8201",
+        "hs:bieu:2613:8202",
+        "hs:bieu:261310:8201",
+        "hs:bieu:26131000:8201"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:261390",
+          "idCau": "bieu:261390#1",
+          "trich": "- Loại khác"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:26131000#1",
+          "trich": "- Đã nung",
+          "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715"
+        },
+        {
+          "idCau": "bieu:2613#1",
+          "trich": "Quặng molipden và tinh quặng molipden",
+          "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+        },
+        {
+          "idCau": "nhom:2613:ct:5#1",
+          "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+          "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+        },
+        {
+          "idCau": "bieu:261310#1",
+          "trich": "- Đã nung",
+          "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715"
+        },
+        {
+          "idCau": "bieu:261390#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:26139000",
+      "maSo": "26139000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2613:8201",
+        "hs:bieu:2613:8202"
+      ],
+      "loaiAnhEm": [
+        {
+          "anhEm": "bieu:261310",
+          "idCau": "bieu:261310#1",
+          "trich": "- Đã nung"
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:26139000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "bieu:2613#1",
+          "trich": "Quặng molipden và tinh quặng molipden",
+          "vanTay": "7199925f2f7fe4fe5d3e0708ed98ef0c6536ced0462f9b66c10efa260d7e8725"
+        },
+        {
+          "idCau": "nhom:2613:ct:5#1",
+          "trich": "Nhóm này không bao gồm molybdenite được chế biến làm chất bôi trơn (nhóm 25.30).",
+          "vanTay": "6d494ab4e92c9dcc99893245d92d1f35ae82b29d265d0bf4bbbe682e70fae241"
+        },
+        {
+          "idCau": "bieu:261310#1",
+          "trich": "- Đã nung",
+          "vanTay": "3670b8b4b956e294969f4d1d0d10e2b679e52c4e65529894bba56af1913bf715"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
